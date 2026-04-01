@@ -1,0 +1,38 @@
+{
+  "version": 4,
+  "configurations": [
+    {
+      "name": "Arduino",
+      "compilerPath": "/usr/bin/g++",
+      "compilerArgs": [
+        "-w",
+        "-std=gnu++11",
+        "-fpermissive",
+        "-fno-exceptions",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-fno-threadsafe-statics"
+      ],
+      "intelliSenseMode": "gcc-x64",
+      "includePath": [
+        "/home/codespace/.arduino15/packages/esp32/hardware/esp32/3.3.7/libraries/**",
+        "/home/codespace/.arduino15/packages/esp32/hardware/esp32/3.3.7/libraries/**/src",
+        "/home/codespace/Arduino/libraries/**",
+        "/home/codespace/Arduino/libraries/**/src",
+        "/home/codespace/Arduino/**",
+        "/workspaces/chicken-door-operator/**"
+      ],
+      "forcedInclude": [],
+      "cStandard": "c11",
+      "cppStandard": "c++11",
+      "defines": [
+        "F_CPU=16000000L",
+        "ARDUINO=10607",
+        "ARDUINO_ESP32",
+        "ARDUINO_ARCH_ESP32",
+        "USBCON",
+        "__cplusplus=201103L"
+      ]
+    }
+  ]
+}
